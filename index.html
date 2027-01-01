@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FUTURISTIC-AI | Websites for small businesses</title>
+<meta name="description" content="FUTURISTIC-AI designs and builds fast, mobile-friendly business and 3D websites for small businesses. Packages from ₹10,000.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="FUTURISTIC-AI">
+<meta property="og:title" content="FUTURISTIC-AI | Websites for small businesses">
+<meta property="og:description" content="FUTURISTIC-AI designs and builds fast, mobile-friendly business and 3D websites for small businesses. Packages from ₹10,000.">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"FUTURISTIC-AI","description":"FUTURISTIC-AI designs and builds fast, mobile-friendly business and 3D websites for small businesses. Packages from ₹10,000.","telephone":"+918639943053","email":"businesskhan7638@gmail.com","areaServed":"Worldwide","priceRange":"₹10,000 - ₹50,000"}</script>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,800&display=swap" rel="stylesheet">
+<style>
+html{scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+:root{--bg:rgb(3,3,18);--soft:#cfe9ff;--pop:#00f0ff;--dark:#05051a;--s:min(220px,42vw)}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:#fff;font:400 17px/1.6 "Bricolage Grotesque",system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit}
+nav{position:fixed;inset:0 0 auto;display:flex;justify-content:space-between;padding:18px 24px;font-weight:800;z-index:3;background:linear-gradient(#0008,#0000)}
+h1{font-size:clamp(2.6rem,7vw,5.2rem);line-height:1;font-weight:800;text-shadow:0 4px 0 #0005,0 10px 30px #0006}
+h2{font-size:clamp(2rem,5vw,3.4rem);line-height:1.1;font-weight:800;margin-bottom:16px}
+p{color:var(--soft)}
+section{min-height:100vh;display:flex;align-items:center;max-width:1100px;margin:auto;padding:90px 24px;perspective:1000px}
+section:nth-of-type(even){justify-content:flex-end}
+.panel{width:min(520px,100%);transform-style:preserve-3d;will-change:transform,opacity}
+.panel p{margin:14px 0 24px}
+.btn{display:inline-block;background:var(--pop);color:var(--dark);border:0;border-radius:8px;padding:14px 26px;font-family:inherit;font-size:1rem;font-weight:800;text-decoration:none;cursor:pointer;box-shadow:0 6px 0 #ff2bd6}
+.btn:active{transform:translateY(4px);box-shadow:0 2px 0 #ff2bd6}
+.bg{position:fixed;inset:0;z-index:-1;overflow:hidden;perspective:900px;pointer-events:none}
+.floor{position:absolute;left:-50%;right:-50%;bottom:-30%;height:90%;transform:rotateX(75deg);background:linear-gradient(#ff2bd6aa 2px,#0000 2px) 0 0/80px 80px,linear-gradient(90deg,#00f0ffaa 2px,#0000 2px) 0 0/80px 80px;-webkit-mask:linear-gradient(#0000,#000);mask:linear-gradient(#0000,#000)}
+.mover{position:absolute;left:50%;top:50%;width:var(--s);height:var(--s);margin:calc(var(--s)/-2);transform-style:preserve-3d}
+.cube{position:absolute;inset:0;transform-style:preserve-3d}
+.cube div{position:absolute;inset:0;display:grid;place-items:center;border:3px solid var(--c);box-shadow:0 0 30px var(--c),inset 0 0 40px var(--c);border-radius:14px;font-size:calc(var(--s)/7);font-weight:800;color:#fff;text-shadow:0 0 12px var(--c);background:#080820cc}
+.cube div:nth-child(1){--c:#00f0ff;transform:translateZ(calc(var(--s)/2))}
+.cube div:nth-child(2){--c:#ff2bd6;transform:rotateY(90deg) translateZ(calc(var(--s)/2))}
+.cube div:nth-child(3){--c:#9d5cff;transform:rotateY(180deg) translateZ(calc(var(--s)/2))}
+.cube div:nth-child(4){--c:#39ff88;transform:rotateY(-90deg) translateZ(calc(var(--s)/2))}
+.cube div:nth-child(5){--c:#ff8a00;transform:rotateX(90deg) translateZ(calc(var(--s)/2))}
+.cube div:nth-child(6){--c:#3d7bff;transform:rotateX(-90deg) translateZ(calc(var(--s)/2))}
+form{background:#fff;color:var(--dark);border-radius:16px;padding:26px;display:grid;gap:12px;box-shadow:0 30px 60px #0007}
+label{display:grid;gap:4px;font-weight:800}
+input,textarea{width:100%;padding:11px;border:2px solid #c9c5ee;border-radius:8px;font:inherit}
+:focus-visible{outline:3px solid #ff6b8b;outline-offset:2px}
+.hide{display:none}
+footer{text-align:center;padding:24px}
+@media(max-width:760px){:root{--s:140px}.panel{background:#0007;padding:22px;border-radius:16px}}
+canvas{position:absolute;inset:0;width:100%;height:100%}
+.ring{position:absolute;inset:-45%;border:4px solid #00f0ff;border-radius:50%;box-shadow:0 0 25px #00f0ff,inset 0 0 25px #00f0ff;animation:a 7s linear infinite}
+.ring+.ring{inset:-70%;border-color:#ff2bd6;box-shadow:0 0 25px #ff2bd6,inset 0 0 25px #ff2bd6;animation:b 11s linear infinite}
+@keyframes a{from{transform:rotateX(70deg) rotateY(0)}to{transform:rotateX(70deg) rotateY(360deg)}}
+@keyframes b{from{transform:rotateY(65deg) rotateX(0)}to{transform:rotateY(65deg) rotateX(-360deg)}}
+.panel{background:#0a0a2899;border:1px solid #00f0ff88;border-radius:18px;padding:28px;box-shadow:0 0 40px #00f0ff33}
+h1,h2{text-shadow:2px 0 #ff2bd6,-2px 0 #00f0ff,0 0 30px #9d5cff}
+@media(prefers-reduced-motion:reduce){.ring{animation:none}}
+.floor{display:none}
+.glow{position:absolute;inset:0;background:radial-gradient(circle at 75% 25%,#5b2bd680,#0000 45%),radial-gradient(circle at 15% 75%,#2140d980,#0000 45%),radial-gradient(ellipse at 50% 105%,#8b3dff66,#0000 55%)}
+.orb,.gem,.tri{position:absolute;width:var(--w);height:var(--w);animation:bob 7s ease-in-out infinite alternate}
+.orb{border-radius:50%;background:radial-gradient(circle at 32% 28%,#fff,#a9a0ff 12%,#5a37d6 40%,#1a0f5c 72%,#8a4dff);box-shadow:0 0 40px #6b3cff88}
+.gem{border-radius:22%;background:linear-gradient(135deg,#b9a8ffcc,#4b2fc4aa 45%,#140c4acc);border:1px solid #c9b8ff99;box-shadow:inset -10px -10px 20px #0007,0 0 30px #6b3cff77}
+.tri{clip-path:polygon(50% 0,100% 85%,0 100%);background:linear-gradient(115deg,#d7b8ff 0 30%,#7a3ff0 31% 55%,#25106e 56%)}
+@keyframes bob{from{transform:translateY(-14px) rotate(-12deg)}to{transform:translateY(18px) rotate(22deg)}}
+.orb:nth-of-type(even),.tri{animation-duration:10s}
+.panel{background:#14103ab3;border-color:#8f6bff77;box-shadow:0 0 40px #6b3cff44}
+h1,h2{text-shadow:0 4px 30px #7a4dffaa}
+@media(max-width:760px){.orb,.gem,.tri{zoom:.65}}
+@media(prefers-reduced-motion:reduce){.orb,.gem,.tri{animation:none}}
+.links{display:flex;gap:22px}.links a{text-decoration:none}
+#contact{justify-content:center}#contact .panel{width:min(600px,100%);text-align:center}
+#contact form{margin-top:22px;text-align:left;gap:18px;padding:30px;color:#fff;border-radius:24px;border:1px solid #ffffff2e;background:linear-gradient(160deg,#261a66e6,#0d0a2ce6);box-shadow:0 30px 80px #000a,0 0 60px #7a4dff55}
+.bar{height:6px;border-radius:9px;background:#ffffff1f;overflow:hidden}.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#00f0ff,#9d5cff,#ff2bd6);transition:width .4s}
+fieldset{border:0;min-width:0}legend{font-weight:800;margin-bottom:10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chips label{position:relative}.chips input{position:absolute;opacity:0}
+.chips span{display:block;padding:8px 16px;border:1px solid #ffffff40;border-radius:99px;cursor:pointer;transition:.25s}
+.chips input:checked+span{background:linear-gradient(90deg,#5b5bff,#b44dff);border-color:#fff;transform:translateY(-2px);box-shadow:0 8px 20px #8a4dff88}
+.chips input:focus-visible+span{outline:3px solid #00f0ff}
+.f{position:relative}
+.f input,.f textarea{display:block;width:100%;padding:26px 16px 8px;background:#ffffff0f;color:#fff;border:1px solid #ffffff33;border-radius:14px;font:inherit;transition:.25s}
+.f label{position:absolute;left:17px;top:16px;font-weight:400;color:#c9c3ff;pointer-events:none;transition:.2s}
+.f :focus+label,.f :not(:placeholder-shown)+label{top:4px;font-size:.75rem}
+.f input:focus,.f textarea:focus{outline:0;border-color:#00f0ff;box-shadow:0 0 0 4px #00f0ff2e}
+.f :not(:placeholder-shown):valid{border-color:#39ff88}
+.send{width:100%;color:#fff;background:linear-gradient(90deg,#4d6bff,#a64dff,#ff2bd6);box-shadow:0 10px 30px #8a4dff88;border-radius:14px;padding:16px;transition:transform .2s}
+.send:hover{transform:translateY(-2px)}.send:disabled{opacity:.6;cursor:default}
+.status{text-align:center;font-weight:800}
+@media(max-width:760px){.links a:not(:last-child){display:none}#contact .panel{padding:16px}#contact form{padding:18px}}
+nav{align-items:center;gap:10px;padding:14px 18px;background:linear-gradient(#07061ee6,#07061e00)}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-size:1.15rem;letter-spacing:.06em}
+.logo i{width:30px;height:30px;border-radius:9px;transform:rotate(45deg);background:conic-gradient(#00f0ff,#9d5cff,#ff2bd6,#00f0ff);box-shadow:0 0 20px #9d5cff;animation:spin 6s linear infinite}
+@keyframes spin{to{transform:rotate(405deg)}}
+.logo span,.logo em{font-style:normal;background:linear-gradient(90deg,#fff,#00f0ff,#c58bff,#fff) 0 0/200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 5s linear infinite}
+.logo em{filter:drop-shadow(0 0 8px #00f0ff)}
+@keyframes shine{to{background-position:-200% 0}}
+.links{gap:4px;padding:5px;border-radius:99px;background:#14103acc;border:1px solid #8f6bff66;box-shadow:0 8px 30px #0008,0 0 24px #7a4dff55;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.links a{padding:6px 16px;border-radius:99px;transition:.25s}
+.links a:hover{background:#ffffff1f;text-shadow:0 0 10px #00f0ff;transform:translateY(-2px)}
+.links a:last-child{background:linear-gradient(90deg,#4d6bff,#a64dff,#ff2bd6);box-shadow:0 0 18px #a64dffaa}
+.items{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:18px 0 22px;perspective:700px}
+.item{position:relative;display:flex;flex-direction:column;gap:8px;padding:18px;border-radius:18px;border:1px solid transparent;background:radial-gradient(circle at var(--mx,50%) var(--my,0%),#8a4dff66,#0000 60%) padding-box,linear-gradient(#17124a,#0c0a28) padding-box,linear-gradient(135deg,#00f0ff,#9d5cff55 45%,#ff2bd6) border-box;box-shadow:0 18px 30px #0008;transition:transform .25s,box-shadow .25s}
+.item:hover{box-shadow:0 24px 45px #7a4dff88}
+.item svg{width:44px;height:44px;padding:10px;border-radius:13px;fill:none;stroke:#fff;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round;background:linear-gradient(135deg,#4d6bff,#b44dff);box-shadow:0 5px 0 #2b1a80,0 10px 20px #8a4dff88}
+.item b{font-size:1.05rem;line-height:1.25}.item span{color:var(--soft);font-size:.92rem;line-height:1.45}
+@media(max-width:560px){.items{grid-template-columns:1fr}.logo{font-size:.95rem}}
+@media(prefers-reduced-motion:reduce){.logo i,.logo span,.logo em{animation:none}}
+.panel.solo{border:1px solid transparent;background:linear-gradient(#15104299,#0c0a28e6) padding-box,linear-gradient(135deg,#00f0ff,#9d5cff44 45%,#ff2bd6) border-box}
+.solo svg{width:72px;height:72px;padding:17px;margin-bottom:18px;border-radius:22px;fill:none;stroke:#fff;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round;background:linear-gradient(135deg,#4d6bff,#b44dff);box-shadow:0 7px 0 #2b1a80,0 16px 30px #8a4dff99}
+.aura{position:absolute;left:0;top:0;width:520px;height:520px;margin:-260px;border-radius:50%;background:conic-gradient(#00f0ff,#4d6bff,#b44dff,#ff2bd6,#ff8a00,#39ff88,#00f0ff);filter:blur(80px);opacity:0;transition:opacity .6s;will-change:transform}
+@media(max-width:760px){.aura{width:320px;height:320px;margin:-160px;filter:blur(55px)}}
+.item strong{font-size:1.15rem;color:#7ff6ff;margin-top:auto}.item .btn{text-align:center;padding:10px 14px;color:#fff;background:linear-gradient(90deg,#4d6bff,#a64dff,#ff2bd6);box-shadow:0 6px 18px #8a4dff88}
+@media(max-width:900px){.links a{padding:6px 10px}}
+.shot{display:grid;place-items:center;aspect-ratio:16/10;border-radius:12px;border:1px dashed #c58bff;color:var(--soft);background:linear-gradient(135deg,#4d6bff44,#ff2bd633)}
+body.deep section{display:block;min-height:0;padding:0;perspective:none}
+body.deep .panel{position:fixed;top:0;left:max(24px,50% - 526px);width:min(560px,100% - 48px);transform-origin:50% 40%}
+body.deep section:nth-of-type(even) .panel{left:auto;right:max(24px,50% - 526px)}
+body.deep #contact .panel{left:0;right:0;margin:auto}
+body.deep footer{position:relative;z-index:2}
+.glow.two{filter:hue-rotate(140deg);opacity:0}
+.aura{filter:none;-webkit-mask:radial-gradient(closest-side,#000,#0000);mask:radial-gradient(closest-side,#000,#0000)}
+.links{backdrop-filter:none;-webkit-backdrop-filter:none}
+.cover{position:relative;overflow:hidden;align-content:center;justify-items:center;gap:4px;border:0;color:#fff;font-weight:800;line-height:1.2;text-align:center;padding:8px;text-shadow:0 2px 8px #000a;box-shadow:0 10px 24px #0008}
+.cover i{font-style:normal;font-size:2.8rem}
+.cover img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top}
+.aura{transition:opacity .1s;animation:swirl 9s linear infinite}
+@keyframes swirl{to{rotate:360deg}}
+body.deep #work .panel,#work .panel{width:min(900px,100% - 48px);left:0;right:0;margin-inline:auto}
+#work .item{border-radius:6px;transition:translate .25s,scale .25s,box-shadow .25s,transform .25s}
+#work .cover{aspect-ratio:21/10!important;border-radius:3px}
+@media(hover:hover){
+#work .item:hover{translate:0 -40px;scale:1.05;z-index:3;box-shadow:0 60px 60px #000b,0 0 40px #a64dffaa}
+#work .item:hover::after{content:"";position:absolute;left:0;right:0;top:100%;height:60px}
+}
+.aura{width:950px;height:950px;margin:-475px;transition:opacity .4s}
+@media(max-width:760px){.aura{width:560px;height:560px;margin:-280px}}
+.reach,.float{display:flex;gap:10px}.reach{justify-content:center;margin-top:18px}
+.float{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:4;flex-direction:column}
+.wa,.em{padding:11px 20px;border-radius:99px;font-weight:800;text-decoration:none;text-align:center;color:#fff;box-shadow:0 8px 24px #0009;transition:transform .2s}
+.wa{background:#0b7a4b}.em{background:linear-gradient(90deg,#4d6bff,#a64dff)}.wa:hover,.em:hover{transform:translateY(-3px)}
+@media(max-width:760px){.float{flex-direction:row}.float a{padding:9px 14px;font-size:.9rem}}
+</style>
+</head>
+<body>
+<nav><a class="logo" href="#"><i></i><span>FUTURISTIC<em>-AI</em></span></a><div class="links"><a href="#services">Services</a><a href="#process">Process</a><a href="#work">Work</a><a href="#prices">Prices</a><a href="#faq">Questions</a><a href="#contact">Contact us</a></div></nav>
+<div class="bg" aria-hidden="true">
+  <canvas id="stars"></canvas><div class="floor" id="floor"></div>
+  <div class="glow"></div><div class="glow two"></div><div class="aura" id="aura"></div>
+  <i class="orb" style="--w:90px;left:84%;top:6%"></i><i class="orb" style="--w:130px;left:-40px;top:72%"></i><i class="orb" style="--w:46px;left:10%;top:16%"></i><i class="orb" style="--w:34px;left:72%;top:82%"></i>
+  <i class="gem" style="--w:54px;left:5%;top:40%"></i><i class="gem" style="--w:38px;left:90%;top:58%"></i>
+  <i class="tri" style="--w:70px;left:88%;top:32%"></i><i class="tri" style="--w:44px;left:24%;top:86%"></i>
+  <div class="mover" id="mover"><div class="ring"></div><div class="ring"></div><div class="cube" id="cube"><div>Design</div><div>Build</div><div>Launch</div><div>Grow</div><div>Mobile</div><div>Fast</div></div></div>
+</div>
+
+<section><div class="panel"><h1>Websites that bring your business customers</h1><p>FUTURISTIC-AI designs and builds fast, mobile-friendly websites for small businesses anywhere in the world.</p><a class="btn" href="#contact">Get your website</a></div></section>
+<section id="services"><div class="panel"><h2>We create stunning 3D websites</h2><div class="items"><div class="item"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l9 5v10l-9 5-9-5V7zM3 7l9 5 9-5M12 12v10"/></svg><b>Premium websites</b><span>Custom design, depth, motion and careful detail that make your brand stand out.</span></div><div class="item"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3zM3 9h18"/></svg><b>Front-end</b><span>The pages your visitors see and use: layout, 3D effects, animation and mobile design.</span></div><div class="item"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg><b>Back-end</b><span>The part behind the pages: saving enquiries, logins, bookings and an admin area to manage content.</span></div></div><a class="btn" href="#contact">Start your project</a></div></section>
+<section><div class="panel"><h2>Why choose us</h2><div class="items"><div class="item"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l4-1L19 8l-3-3L5 16z"/></svg><b>A design made for you</b><span>Your services, photos and colours, laid out clearly so visitors know what you offer.</span></div><div class="item"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2h10v20H7zM11 18h2"/></svg><b>Works on every phone</b><span>Pages that are easy to read and easy to tap, wherever your customers are.</span></div><div class="item"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3zM3 6l9 7 9-7"/></svg><b>Easy to reach you</b><span>A contact form so customers can send you enquiries at any hour.</span></div></div></div></section>
+<section><div class="panel"><h2>What we build</h2><div class="items"><div class="item"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v6H4zM4 14h16v6H4z"/></svg><b>Business websites</b><span>Your services, location, hours and photos in one place.</span></div><div class="item"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 10-13h-7z"/></svg><b>Clinic and dentist sites</b><span>Treatments, doctor profiles and an appointment enquiry form.</span></div><div class="item"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l9 5v10l-9 5-9-5V7zM3 7l9 5 9-5M12 12v10"/></svg><b>Shops and restaurants</b><span>Menus or product showcases that look good on a phone.</span></div><div class="item"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3zM3 9h18"/></svg><b>Landing pages and redesigns</b><span>A page for one offer, or a fresh look for an old site.</span></div></div></div></section>
+<section id="process"><div class="panel"><h2>How it works</h2><div class="items"><div class="item"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg><b>1. Talk</b><span>Tell us about your business and your customers.</span></div><div class="item"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v6H4zM4 14h16v6H4z"/></svg><b>2. Design</b><span>We show you a design and change it with your feedback.</span></div><div class="item"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 10-13h-7z"/></svg><b>3. Build</b><span>We make it work on phones and computers.</span></div><div class="item"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l9 5v10l-9 5-9-5V7zM3 7l9 5 9-5M12 12v10"/></svg><b>4. Launch</b><span>We put it online and show you how enquiries reach you.</span></div></div></div></section>
+<section id="work"><div class="panel"><h2>My work</h2><div class="items"><div class="item"><div class="shot cover" style="aspect-ratio:12/5;padding:0"><img alt="Home page of the Flaavorish Waffle Lounge demo" src="images/flaavorish.webp" loading="lazy" decoding="async"></div><b>Waffle and dessert lounge</b><span>Demo website for a dessert lounge.</span><a class="btn" href="https://flaavorish-waffle.preview.emergentagent.com/" target="_blank" rel="noopener">View demo</a></div><div class="item"><div class="shot cover" style="aspect-ratio:12/5;padding:0"><img alt="Home page of the Al-Bait Mandi demo" src="images/al-bait-mandi.webp" loading="lazy" decoding="async"></div><b>Mandi restaurant</b><span>Demo website for a late-night mandi and grill restaurant.</span><a class="btn" href="https://madhapur-menu.preview.emergentagent.com/" target="_blank" rel="noopener">View demo</a></div><div class="item"><div class="shot cover" style="aspect-ratio:21/10;padding:0"><img alt="Home page of the Aster &amp; Rowe interior design demo" src="images/aster-and-rowe.webp" loading="lazy" decoding="async"></div><b>Interior design studio</b><span>Demo website for Aster &amp; Rowe, an interior design studio.</span><a class="btn" href="https://design-studio-2366.preview.emergentagent.com/" target="_blank" rel="noopener">View demo</a></div><div class="item"><div class="shot cover" style="aspect-ratio:13/6;padding:0"><img alt="Home page of the Void &amp; Form clothing store demo" src="images/void-and-form.webp" loading="lazy" decoding="async"></div><b>Clothing store</b><span>Demo online store for VØID &amp; FORM, a fashion label.</span><a class="btn" href="https://threads-store-288.preview.emergentagent.com/" target="_blank" rel="noopener">View demo</a></div></div></div></section>
+<section id="prices"><div class="panel"><h2>Website prices</h2><div class="items"><div class="item"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 10-13h-7z"/></svg><b>Starter website</b><span>A two-page site with your details and a contact form.</span><strong>₹10,000</strong><a class="btn" href="#contact">Get a quote</a></div><div class="item"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3zM3 9h18"/></svg><b>Premium website</b><span>Custom design for your services, photos and enquiries.</span><strong>₹20,000</strong><a class="btn" href="#contact">Get a quote</a></div><div class="item"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l9 5v10l-9 5-9-5V7zM3 7l9 5 9-5M12 12v10"/></svg><b>Premium 3D website</b><span>Custom 3D design, scrolling animation and rich detail.</span><strong>₹50,000</strong><a class="btn" href="#contact">Get a quote</a></div></div></div></section>
+<section id="faq"><div class="panel"><h2>Questions</h2><div class="items"><div class="item"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3zM3 9h18"/></svg><b>What do you need from me?</b><span>Your business name, services, contact details and any photos or logo.</span></div><div class="item"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg><b>How long does it take and what does it cost?</b><span>Packages are ₹10,000 (two pages), ₹20,000 (premium) and ₹50,000 (3D). Send a message for your timeline.</span></div><div class="item"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v6H4zM4 14h16v6H4z"/></svg><b>Will it work on mobile?</b><span>Yes, every page is designed for phones and computers.</span></div></div></div></section>
+<section id="contact"><div class="panel">
+  <h2>Tell us about your business</h2>
+  <div class="reach"><a class="wa" href="https://wa.me/918639943053?text=Hi%20FUTURISTIC-AI%2C%20I%20would%20like%20a%20website." target="_blank" rel="noopener">WhatsApp</a><a class="em" href="mailto:businesskhan7638@gmail.com?subject=Website%20enquiry">Email</a></div><form name="contact" method="POST" data-netlify="true" netlify-honeypot="company-url"><input type="hidden" name="form-name" value="contact"><p class="hide"><label>Leave empty<input name="company-url"></label></p><div class="bar" aria-hidden="true"><i></i></div><fieldset><legend>What would you like?</legend><div class="chips"><label><input type="radio" name="type" value="3D website" required><span>3D website</span></label><label><input type="radio" name="type" value="Premium website"><span>Premium website</span></label><label><input type="radio" name="type" value="Front-end"><span>Front-end</span></label><label><input type="radio" name="type" value="Back-end"><span>Back-end</span></label><label><input type="radio" name="type" value="Full website"><span>Full website</span></label><label><input type="radio" name="type" value="Not sure yet"><span>Not sure yet</span></label></div></fieldset><div class="f"><input id="name" name="name" placeholder=" " autocomplete="name" required><label for="name">Your name</label></div><div class="f"><input id="email" name="email" placeholder=" " type="email" autocomplete="email" required><label for="email">Email</label></div><div class="f"><input id="phone" name="phone" placeholder=" " type="tel" autocomplete="tel"><label for="phone">Phone or WhatsApp (optional)</label></div><div class="f"><textarea id="message" name="message" rows="4" placeholder=" " required></textarea><label for="message">Tell us about your idea</label></div><button class="btn send" type="submit">Send message</button><p style="text-align:center;font-size:.85rem">We use these details to reply to your enquiry. <a href="privacy.html">Privacy policy</a></p><p class="status" role="status"></p></form>
+</div></section>
+<div class="float"><a class="wa" href="https://wa.me/918639943053?text=Hi%20FUTURISTIC-AI%2C%20I%20would%20like%20a%20website." target="_blank" rel="noopener">WhatsApp</a><a class="em" href="mailto:businesskhan7638@gmail.com?subject=Website%20enquiry">Email</a></div>
+<footer>© 2027 FUTURISTIC-AI · +91 86399 43053 · businesskhan7638@gmail.com · <a href="privacy.html">Privacy policy</a> · <a href="#">Back to top</a></footer>
+
+<script>
+const $=id=>document.getElementById(id);
+const panels=[...document.querySelectorAll('section:not(#contact) .panel')];
+const colors=[[7,6,30],[18,10,56],[9,14,50],[24,9,58],[7,6,30]];
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let sy=scrollY;
+// depth mode: each section stays put and you fly through it
+const deep=!matchMedia('(prefers-reduced-motion: reduce)').matches;
+const secs=[...document.querySelectorAll('section')];
+let parts=[],lastW=0;
+function layout(){
+  if(!deep)return;
+  const h=innerHeight;lastW=innerWidth;
+  document.body.classList.add('deep');
+  parts=secs.map((sec,i)=>{
+    const el=sec.querySelector('.panel'),ph=el.offsetHeight,last=i===secs.length-1;
+    const excess=Math.max(0,ph+150-h);
+    sec.style.height=(excess+(last?h:h*1.15))+'px';
+    return {sec,el,ph,excess,last};
+  });
+  parts.forEach(p=>p.start=p.sec.offsetTop);
+}
+function dive(){
+  const h=innerHeight,gap=h*.75;
+  parts.forEach((p,i)=>{
+    const local=sy-p.start,hold=p.excess+h*.4;
+    let k=1,o=1,x=0;
+    // arrive from one side, leave by the same side, while the next comes from the other
+    const side=i%2?1:-1, away=side*innerWidth*.9;
+    if(i&&local<0){const t=Math.max(0,1+local/gap);x=away*(1-t)*(1-t);k=.8+.2*t;o=Math.min(1,t*1.7)}
+    else if(!p.last&&local>hold){const t=Math.min(1,(local-hold)/gap);x=-away*t*t;k=1-.2*t;o=Math.max(0,1-t*1.3)}
+    const y=Math.max(80,(h-p.ph)/2)-Math.min(p.excess,Math.max(0,local));
+    p.el.style.transformOrigin=`50% ${h/2-y}px`;
+    p.el.style.transform=`translate3d(${x}px,${y}px,0) scale(${k})`;
+    p.el.style.opacity=o;
+    p.el.style.visibility=o?'visible':'hidden';
+  });
+}
+function draw(){
+  const h=innerHeight, max=document.documentElement.scrollHeight-h;
+  const p=max>0?Math.min(1,Math.max(0,sy/max)):0;
+  const t=p*(colors.length-1), i=Math.min(colors.length-2,Math.floor(t)), f=t-i;
+  document.body.style.backgroundColor=`rgb(${colors[i].map((c,k)=>Math.round(c+(colors[i+1][k]-c)*f))})`;
+  document.querySelector('.glow.two').style.opacity=.5-Math.cos(p*Math.PI*4)/2;
+  if(still) return;
+  const wide=innerWidth>760;
+  const x=(wide?Math.cos(t*Math.PI)*innerWidth*.24:Math.cos(t*Math.PI)*innerWidth*.25);
+  const y=wide?Math.sin(p*Math.PI*8)*40:h*.3;
+  $('mover').style.transform=`translate3d(${x}px,${y}px,${Math.sin(t*Math.PI)**2*120}px) rotateZ(${x/6}deg)`;
+  $('cube').style.transform=`rotateX(${-20+p*1080}deg) rotateY(${30+p*1440}deg)`;
+  document.querySelectorAll('.orb,.gem,.tri').forEach((el,n)=>el.style.translate=`0 ${Math.sin(sy/600+n)*50}px`);
+  if(deep)dive();
+}
+// ease towards the real scroll position, at the same pace on any screen refresh rate
+let then=performance.now();
+function glide(now){
+  const k=1-Math.exp(-(now-then)/180);then=now;
+  const gap=scrollY-sy;
+  if(Math.abs(gap)>.3){sy+=gap*k;draw()}else if(gap){sy=scrollY;draw()}
+  requestAnimationFrame(glide);
+}
+const relayout=()=>{layout();draw()};
+// leave the layout alone while a phone keyboard is open
+addEventListener('resize',()=>{if(innerWidth!==lastW||!document.activeElement.matches('input,textarea'))relayout()});
+addEventListener('load',relayout);
+if(document.fonts)document.fonts.ready.then(relayout);
+layout();
+if(still)addEventListener('scroll',()=>{sy=scrollY;draw()},{passive:true});
+else requestAnimationFrame(glide);
+draw();
+
+// 3D starfield: flies forward, faster while scrolling
+const cv=$('stars'),g=cv.getContext('2d');
+const stars=Array.from({length:260},()=>({x:Math.random()*2-1,y:Math.random()*2-1,z:Math.random()}));
+let last=scrollY;
+function fly(){
+  const w=innerWidth,h=innerHeight;
+  if(cv.width!==w||cv.height!==h){cv.width=w;cv.height=h}
+  const speed=.002+Math.min(.04,Math.abs(scrollY-last)*.0006);last=scrollY;
+  g.clearRect(0,0,w,h);
+  stars.forEach((s,n)=>{
+    if(!still){s.z-=speed;if(s.z<=.05)s.z=1}
+    const size=(1-s.z)*3+.5;
+    g.fillStyle=n%3?'#8f9bff66':'#c58bff88';
+    g.fillRect(w/2+s.x/s.z*w/2,h/2+s.y/s.z*h/2,size,size);
+  });
+  if(!still)requestAnimationFrame(fly);
+}
+fly();
+if(still)addEventListener('resize',fly);
+
+const form=document.querySelector('form'),bar=form.querySelector('.bar i'),status=form.querySelector('.status'),send=form.querySelector('.send');
+const progress=()=>{
+  const done=[!!form.querySelector('[name=type]:checked'),...['name','email','message'].map(n=>{const el=form.elements[n];return el.value.trim()!==''&&el.checkValidity()})];
+  bar.style.width=done.filter(Boolean).length*25+'%';
+};
+form.addEventListener('input',progress);form.addEventListener('change',progress);
+form.addEventListener('submit',async e=>{
+  e.preventDefault();
+  send.disabled=true;send.textContent='Sending…';status.textContent='';
+  try{
+    const res=await fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(form)).toString()});
+    if(!res.ok)throw new Error(res.status);
+    form.reset();progress();
+    status.textContent='✓ Message sent. Thank you, we will be in touch.';
+  }catch(err){
+    status.textContent='Your message was not sent. Please check your connection and try again.';
+  }
+  send.disabled=false;send.textContent='Send message';
+});
+
+// cards lean towards the pointer
+if(!still)document.querySelectorAll('.item').forEach(c=>{
+  c.addEventListener('pointermove',e=>{
+    const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;
+    c.style.setProperty('--mx',x*100+'%');c.style.setProperty('--my',y*100+'%');
+    c.style.transform=`rotateX(${(.5-y)*18}deg) rotateY(${(x-.5)*18}deg) translateZ(25px)`;
+  });
+  for(const t of ['pointerleave','pointercancel','pointerup'])c.addEventListener(t,()=>c.style.transform='');
+});
+
+// colour aura that drifts after the cursor or finger
+if(!still){
+  const aura=$('aura');
+  let tx=innerWidth/2,ty=innerHeight/2,ax=tx,ay=ty,prev=performance.now();
+  const aim=e=>{tx=e.clientX;ty=e.clientY;aura.style.opacity=.6};
+  addEventListener('pointermove',aim,{passive:true});
+  addEventListener('pointerdown',aim,{passive:true});
+  (function flow(now){
+    // quick, soft follow plus a wide slow wander around the cursor
+    const k=1-Math.exp(-Math.max(0,now-prev)/90);prev=now;
+    ax+=(tx+Math.sin(now/900)*90-ax)*k;ay+=(ty+Math.cos(now/1200)*70-ay)*k;
+    aura.style.transform=`translate3d(${ax}px,${ay}px,0)`;
+    requestAnimationFrame(flow);
+  })(prev);
+}
+</script>
+</body>
+</html>
